@@ -335,3 +335,10 @@ Searches selected post types after a user types, displaying results below field.
 - [Connector for Gravity Forms and MailPoet](https://wordpress.org/plugins/connector-for-gravityforms-mailpoet/) - Integrate Gravity Forms with Mailpoet to easily subscribe users to your Mailpoet newsletters upon form submission.
 - [CleanTalk doBoard Add-On for Gravity Forms](https://wordpress.org/plugins/cleantalk-doboard-add-on-for-gravity-forms/) - Integrates Gravity Forms with doBoard, Ñreates tasks in the doBoard task board for each submission of forms.
 - [Notification Review for Gravity Forms](https://wordpress.org/plugins/notification-review-for-gravity-forms/) - Adds a "Notification Review" submenu item under Forms to display a table of all Gravity Forms notifications with Send To, From Name, From Email, Reply To, BCC, and Subject, with filtering by form status, form title, and search by email or subject.
+- [Integrate Asana with Gravity Forms](https://wordpress.org/plugins/integrate-asana-with-gravity-forms/) - Turn Gravity Forms submissions into Asana tasks through a Gravity Forms feed.
+- [Mass Email Notifications for Gravity Forms](https://wordpress.org/plugins/mass-email-notifications-for-gravity-forms/) - Send a Gravity Forms notification to everyone who has submitted a form.
+- [GravityOps Search](https://wordpress.org/plugins/gravityops-search/) - Search and display Gravity Forms entries on any page with a single shortcode.
+- [GravityOps Forum](https://wordpress.org/plugins/gravityops-forum/) - Run a community forum on WordPress where every post is a Gravity Forms entry.
+- [Folders4Gravity](https://wordpress.org/plugins/folders-4-gravity/) - Organize Gravity Forms forms and GravityView views into folders you can reorder by drag and drop.
+- [GravityOps AI Feed](https://brightleafdigital.io/gravityops-ai-feed/) - Use Claude or OpenAI as a Gravity Forms feed to generate text and images from submissions.
+- [Kanban View for GravityView](https://brightleafdigital.io/turn-gravityview-into-a-kanban-project-board/) - Show Gravity Forms entries as movable cards on a Kanban board inside GravityView.
